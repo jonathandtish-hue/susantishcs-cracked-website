@@ -1,0 +1,145 @@
+{
+  "name": "Dr. Jane Smith",
+  "title": "Licensed Clinical Psychologist",
+  "tagline": "Creating a safe space for healing and growth",
+  "bio": "I'm a licensed clinical psychologist with over 15 years of experience helping individuals navigate life's challenges. My approach combines evidence-based therapies with a warm, compassionate style that puts clients at ease.",
+  "longBio": "I'm a licensed clinical psychologist with over 15 years of experience helping individuals navigate life's challenges. My approach combines evidence-based therapies with a warm, compassionate style that puts clients at ease. I received my Ph.D. in Clinical Psychology from UCLA and completed my postdoctoral training at the Stanford Medical Center. I'm passionate about helping people discover their inner strength and resilience.",
+  "yearsExperience": 15,
+  "specialties": [
+    "Anxiety Disorders",
+    "Depression",
+    "Relationship Issues",
+    "Trauma & PTSD",
+    "Life Transitions"
+  ],
+  "credentials": [
+    {
+      "title": "Ph.D. in Clinical Psychology",
+      "institution": "University of California, Los Angeles",
+      "year": "2007",
+      "description": "University of California, Los Angeles2007"
+    },
+    {
+      "title": "Licensed Clinical Psychologist",
+      "institution": "California Board of Psychology",
+      "year": "2008",
+      "description": "California Board of Psychology2008"
+    }
+  ],
+  "approach": "My Approach I practice from an integrative perspective, drawing from cognitive-behavioral therapy (CBT), mindfulness-based approaches, and psychodynamic theory. Each person is unique, and I tailor my methods to fit your individual needs and goals.",
+  "services": [
+    {
+      "title": "Individual Therapy",
+      "description": "One-on-one sessions tailored to your unique needs. We'll work together to identify goals and develop strategies for positive change.",
+      "tags": [
+        "Adults",
+        "Adolescents"
+      ],
+      "icon": "🙏"
+    },
+    {
+      "title": "Couples Therapy",
+      "description": "Help for couples experiencing communication difficulties, conflict, or life transitions. Learn new ways to connect and strengthen your relationship.",
+      "tags": [
+        "Relationships",
+        "Communication"
+      ],
+      "icon": "🙏"
+    },
+    {
+      "title": "Online Therapy",
+      "description": "Convenient virtual sessions via secure video platform. Perfect for busy schedules or those who prefer remote care.",
+      "tags": [
+        "Teletherapy",
+        "Flexible"
+      ],
+      "icon": "🙏"
+    }
+  ],
+  "contact": {
+    "email": "drsmith@example-therapy.com",
+    "phone": "(310) 555-0123",
+    "address": "123 Wilshire Blvd, Suite 400, Los Angeles, CA 90025",
+    "website": ""
+  },
+  "socialMedia": [
+    {
+      "platform": "Facebook",
+      "url": "https://facebook.com/drjanesmith",
+      "handle": "@drjanesmith"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/drjanesmith",
+      "handle": "@drjanesmith"
+    },
+    {
+      "platform": "Linkedin",
+      "url": "https://linkedin.com/in/drjanesmith",
+      "handle": "@in"
+    }
+  ],
+  "quote": "\"The greatest discovery of my generation is that human beings can alter their lives by altering their attitudes of mind.\"",
+  "quoteAuthor": "William James",
+  "testimonials": [
+    {
+      "name": "Sarah M.",
+      "text": "\"Dr. Smith helped me through one of the darkest periods of my life. Her compassion and insight were exactly what I needed to find my way back to myself.\"",
+      "role": "Individual Therapy Client",
+      "avatar": ""
+    },
+    {
+      "name": "Tom & Lisa K.",
+      "text": "\"Working with Dr. Smith has transformed our marriage. She gave us tools we use every day to communicate better and support each other.\"",
+      "role": "Couples Therapy Clients",
+      "avatar": ""
+    }
+  ],
+  "resources": [
+    {
+      "title": "Understanding Anxiety",
+      "url": "https://www.psychologytoday.com/basics/anxiety",
+      "description": "",
+      "category": ""
+    },
+    {
+      "title": "Depression Information",
+      "url": "https://www.apa.org/topics/depression",
+      "description": "",
+      "category": ""
+    }
+  ],
+  "audioResources": [],
+  "profileImage": "https://via.placeholder.com/600x600/4A90E2/FFFFFF?text=Dr.+Jane+Smith",
+  "logoImage": "https://via.placeholder.com/200x100/4A90E2/FFFFFF?text=Logo",
+  "seo": {
+    "title": "Dr. Jane Smith - Licensed Therapist",
+    "description": "Experienced therapist specializing in anxiety, depression, and relationship counseling.",
+    "keywords": [
+      "therapist",
+      "counseling",
+      "mental health",
+      "anxiety",
+      "depression"
+    ]
+  },
+  "theme": {
+    "primaryColor": "#3B82F6",
+    "secondaryColor": "#8B5CF6",
+    "accentColor": "#06B6D4"
+  },
+  "_quality": {
+    "completeness": 100,
+    "totalFields": 8,
+    "filledFields": 8,
+    "issues": [],
+    "warnings": [],
+    "extractionConfidence": {
+      "name": 0.9999999999999999,
+      "bio": 1
+    },
+    "avgConfidence": 100
+  },
+  "_scrapedAt": "2025-10-23T03:50:59.715Z",
+  "_nerEnabled": true
+}

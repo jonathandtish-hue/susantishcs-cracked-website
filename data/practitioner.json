@@ -1,0 +1,119 @@
+{
+  "name": "{{name}}",
+  "title": "{{title}}",
+  "tagline": "{{tagline}}",
+  "bio": "{{bio}}",
+  "longBio": "{{longBio}}",
+  "yearsExperience": 10,
+  "specialties": [
+    "{{specialty1}}",
+    "{{specialty2}}",
+    "{{specialty3}}",
+    "{{specialty4}}"
+  ],
+  "credentials": [
+    {
+      "title": "{{credential1Title}}",
+      "institution": "{{credential1Institution}}",
+      "year": "{{credential1Year}}"
+    },
+    {
+      "title": "{{credential2Title}}",
+      "institution": "{{credential2Institution}}",
+      "year": "{{credential2Year}}"
+    }
+  ],
+  "approach": "{{approach}}",
+  "services": [
+    {
+      "title": "{{service1Title}}",
+      "description": "{{service1Description}}",
+      "tags": ["{{service1Tag1}}", "{{service1Tag2}}"],
+      "icon": "{{service1Icon}}"
+    },
+    {
+      "title": "{{service2Title}}",
+      "description": "{{service2Description}}",
+      "tags": ["{{service2Tag1}}", "{{service2Tag2}}"],
+      "icon": "{{service2Icon}}"
+    },
+    {
+      "title": "{{service3Title}}",
+      "description": "{{service3Description}}",
+      "tags": ["{{service3Tag1}}", "{{service3Tag2}}"],
+      "icon": "{{service3Icon}}"
+    }
+  ],
+  "contact": {
+    "email": "{{contactEmail}}",
+    "phone": "{{contactPhone}}",
+    "address": "{{contactAddress}}",
+    "website": "{{websiteURL}}"
+  },
+  "socialMedia": [
+    {
+      "platform": "{{socialPlatform1}}",
+      "url": "{{socialURL1}}"
+    },
+    {
+      "platform": "{{socialPlatform2}}",
+      "url": "{{socialURL2}}"
+    }
+  ],
+  "quote": "{{quote}}",
+  "quoteAuthor": "{{quoteAuthor}}",
+  "testimonials": [
+    {
+      "name": "{{testimonial1Author}}",
+      "text": "{{testimonial1Quote}}",
+      "role": "{{testimonial1Role}}"
+    },
+    {
+      "name": "{{testimonial2Author}}",
+      "text": "{{testimonial2Quote}}",
+      "role": "{{testimonial2Role}}"
+    }
+  ],
+  "resources": [
+    {
+      "title": "{{resource1Title}}",
+      "url": "{{resource1URL}}",
+      "description": "{{resource1Description}}",
+      "category": "{{resource1Category}}"
+    },
+    {
+      "title": "{{resource2Title}}",
+      "url": "{{resource2URL}}",
+      "description": "{{resource2Description}}",
+      "category": "{{resource2Category}}"
+    }
+  ],
+  "audioResources": [
+    {
+      "title": "{{audioResource1Title}}",
+      "url": "{{audioResource1URL}}",
+      "description": "{{audioResource1Description}}",
+      "duration": "{{audioResource1Duration}}"
+    }
+  ],
+  "profileImage": "{{profileImage}}",
+  "logoImage": "{{logoImage}}",
+  "seo": {
+    "title": "{{seoTitle}}",
+    "description": "{{seoDescription}}",
+    "keywords": [
+      "{{keyword1}}",
+      "{{keyword2}}",
+      "{{keyword3}}",
+      "{{keyword4}}",
+      "{{keyword5}}",
+      "{{keyword6}}",
+      "{{keyword7}}"
+    ]
+  },
+  "theme": {
+    "primaryColor": "{{primaryColor}}",
+    "secondaryColor": "{{secondaryColor}}",
+    "accentColor": "{{accentColor}}"
+  }
+}
